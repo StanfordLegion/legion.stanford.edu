@@ -33,7 +33,7 @@ Regent:
 
 ## Libraries
 
-  * [FleCSI: framework for multi-physics simulation](https://github.com/laristra/flecsi)
+  * [FleCSI: framework for multi-physics simulation](https://www.flecsi.org/)
   * [Lux: distributed graph processing](https://github.com/LuxGraph/Lux)
   * [Visualization framework/image compositor](https://github.com/StanfordLegion/image-compositor)
   * [Emacs mode for Regent](https://github.com/StanfordLegion/regent-mode)
